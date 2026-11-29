@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZEVOR GLOBAL GROUP | مجموعة زيفور العالمية</title>
+
+    <meta name="description" content="مجموعة زيفور العالمية - حلول متكاملة في الشبكات والبرمجيات والتكنولوجيا والهندسة والتجارة.">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background: #07111f;
+            color: white;
+            line-height: 1.8;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* HEADER */
+
+        header {
+            background: #0b192b;
+            border-bottom: 1px solid #1b3550;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            min-height: 85px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        .logo span {
+            color: #00c2ff;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #c5d2df;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #00c2ff;
+        }
+
+        .menu-button {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 27px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 570px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            background:
+                radial-gradient(circle at top, #123b60, transparent 65%),
+                linear-gradient(135deg, #07111f, #102d49);
+            padding: 80px 20px;
+        }
+
+        .hero-content {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .hero-label {
+            color: #00c2ff;
+            font-size: 15px;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            line-height: 1.4;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #00c2ff;
+        }
+
+        .hero p {
+            color: #c4d2df;
+            font-size: 17px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        .main-button {
+            display: inline-block;
+            background: #00aeea;
+            color: #04111f;
+            padding: 12px 30px;
+            border-radius: 7px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .main-button:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+        /* GENERAL SECTIONS */
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: #9eb0c2;
+        }
+
+        .section-title span {
+            color: #00c2ff;
+        }
+
+        /* ABOUT */
+
+        .about-content {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            color: #c5d2df;
+            font-size: 17px;
+        }
+
+        /* SERVICES */
+
+        .services {
+            background: #0a192a;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background: #10243a;
+            border: 1px solid #1b3a55;
+            border-radius: 12px;
+            padding: 30px 22px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #00c2ff;
+        }
+
+        .card-icon {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #00c2ff;
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #b5c5d5;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .card a {
+            color: #00c2ff;
+            font-size: 14px;
+        }
+
+        /* VISION */
+
+        .vision-box {
+            background: linear-gradient(135deg, #103554, #0b1c30);
+            border: 1px solid #1d496b;
+            border-radius: 15px;
+            padding: 45px 25px;
+            text-align: center;
+        }
+
+        .vision-box h2 {
+            color: #00c2ff;
+            margin-bottom: 15px;
+        }
+
+        .vision-box p {
+            color: #c5d2df;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        /* CONTACT */
+
+        .contact {
+            background: #0a192a;
+            text-align: center;
+        }
+
+        .contact p {
+            color: #c5d2df;
+            margin-bottom: 25px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #050d17;
+            border-top: 1px solid #1b3550;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        footer h3 {
+            margin-bottom: 8px;
+        }
+
+        footer span {
+            color: #00c2ff;
+        }
+
+        footer p {
+            color: #8295a8;
+            font-size: 13px;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-wrap: wrap;
+                padding: 15px 0;
+            }
+
+            .menu-button {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                gap: 12px;
+                padding: 15px 0;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 26px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="container navbar">
+
+            <a href="#" class="logo">
+                ZEVOR <span>GLOBAL GROUP</span>
+            </a>
+
+            <button class="menu-button" onclick="toggleMenu()">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="#home">الرئيسية</a></li>
+
+                <li><a href="#about">من نحن</a></li>
+
+                <li><a href="#services">قطاعات المجموعة</a></li>
+
+                <li><a href="#vision">رؤيتنا</a></li>
+
+                <li><a href="#contact">تواصل معنا</a></li>
+
+            </ul>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+                ZEVOR GLOBAL GROUP
+            </div>
+
+            <h1>
+                مجموعة زيفور العالمية
+                <br>
+                <span>نصنع المستقبل بالتكنولوجيا</span>
+            </h1>
+
+            <p>
+                مجموعة متكاملة تسعى إلى تقديم حلول مبتكرة
+                في مجالات الشبكات والبرمجيات والتكنولوجيا
+                والهندسة والتجارة، برؤية نحو مستقبل رقمي أفضل.
+            </p>
+
+            <a href="#services" class="main-button">
+                اكتشف قطاعات المجموعة
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>من <span>نحن</span></h2>
+
+                <p>تعرف على مجموعة زيفور العالمية</p>
+
+            </div>
+
+            <div class="about-content">
+
+                <p>
+                    ZEVOR GLOBAL GROUP هي مجموعة متعددة القطاعات،
+                    تهدف إلى تطوير الأعمال وتقديم الحلول والخدمات
+                    الحديثة من خلال قطاعات متخصصة تعمل تحت هوية
+                    مؤسسية واحدة.
+                </p>
+
+                <br>
+
+                <p>
+                    نؤمن بأن الابتكار والتطوير والجودة
+                    هي أساس بناء مستقبل أكثر تقدماً.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+
+    <section class="services" id="services">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>قطاعات <span>المجموعة</span></h2>
+
+                <p>
+                    مجموعة من القطاعات المتخصصة تحت مظلة زيفور
+                </p>
+
+            </div>
+
+
+            <div class="cards">
+
+
+                <div class="card">
+
+                    <div class="card-icon">🌐</div>
+
+                    <h3>Zevor Network</h3>
+
+                    <p>
+                        خدمات الشبكات والاتصالات والبنية التحتية
+                        وحلول الإنترنت وإدارة الشبكات.
+                    </p>
+
+                    <a href="../2.Zevor_Network/index.html">
+                        زيارة القطاع ←
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-icon">💻</div>
+
+                    <h3>Zevor Software</h3>
+
+                    <p>
+                        تطوير البرمجيات والمواقع والتطبيقات
+                        والأنظمة والحلول الرقمية.
+                    </p>
+
+                    <a href="../3.Zevor_Software/index.html">
+                        زيارة القطاع ←
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-icon">🎨</div>
+
+                    <h3>Zevor Graphic Design</h3>
+
+                    <p>
+                        التصميم الإبداعي والهوية البصرية
+                        والتصاميم الرقمية والإعلانية.
+                    </p>
+
+                    <a href="#">
+                        قريباً
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-icon">⚙️</div>
+
+                    <h3>Zevor Technology</h3>
+
+                    <p>
+                        الحلول التقنية والتقنيات الحديثة
+                        والأنظمة الذكية.
+                    </p>
+
+                    <a href="#">
+                        قريباً
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-icon">🏥</div>
+
+                    <h3>Zevor Hospitals</h3>
+
+                    <p>
+                        قطاع الخدمات الصحية والمشاريع
+                        والمبادرات الطبية.
+                    </p>
+
+                    <a href="#">
+                        قريباً
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-icon">🏗️</div>
+
+                    <h3>Zevor Engineering</h3>
+
+                    <p>
+                        الخدمات الهندسية والمشاريع
+                        والحلول الفنية المتخصصة.
+                    </p>
+
+                    <a href="#">
+                        قريباً
+                    </a>
+
+                </div>
+
+
+                <div class="card">
+
+                    <div class="card-icon">🌍</div>
+
+                    <h3>Zevor Trading</h3>
+
+                    <p>
+                        التجارة والأعمال والاستثمار
+                        وتطوير الفرص التجارية.
+                    </p>
+
+                    <a href="#">
+                        قريباً
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VISION SECTION -->
+
+    <section id="vision">
+
+        <div class="container">
+
+            <div class="vision-box">
+
+                <h2>رؤيتنا</h2>
+
+                <p>
+                    أن تكون مجموعة زيفور العالمية علامة مؤسسية
+                    رائدة في تقديم الحلول والخدمات المتكاملة،
+                    وأن تساهم في بناء مستقبل يعتمد على الابتكار
+                    والتكنولوجيا والجودة والاستدامة.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact" id="contact">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>تواصل <span>معنا</span></h2>
+
+                <p>
+                    نحن نعمل على بناء علاقات وشراكات مستقبلية
+                </p>
+
+            </div>
+
+            <p>
+                ZEVOR GLOBAL GROUP
+            </p>
+
+            <a href="#home" class="main-button">
+                العودة إلى الأعلى
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>
+            ZEVOR <span>GLOBAL GROUP</span>
+        </h3>
+
+        <p>
+            مجموعة زيفور العالمية
+        </p>
+
+        <p>
+            جميع الحقوق محفوظة ©
+            <span id="year"></span>
+            ZEVOR GLOBAL GROUP
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function toggleMenu() {
+
+            const menu = document.getElementById("navLinks");
+
+            menu.classList.toggle("active");
+
+        }
+
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+
+        document.querySelectorAll(".nav-links a").forEach(link => {
+
+            link.addEventListener("click", function() {
+
+                document.getElementById("navLinks")
+                    .classList.remove("active");
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
